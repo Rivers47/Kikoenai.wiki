@@ -66,7 +66,7 @@ KIKO_LLM_MODEL=qwen3
 KIKO_LLM_EXTRA_BODY={"chat_template_kwargs":{"enable_thinking":false}}
 ```
 
-> ![WARNING]
+> [!WARNING]
 > `KIKO_LLM_MODEL` must be non-empty, although it is ignored by the server.
 
 ### Context length
